@@ -1,0 +1,23 @@
+{
+  "name": "textkit",
+  "version": "0.1.0",
+  "description": "Tiny text utilities CLI used as a GitHub workflow playground",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "textkit": "src/cli.ts"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "start": "node src/cli.ts",
+    "test": "node --test \"test/**/*.test.ts\"",
+    "typecheck": "tsc"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  }
+}

@@ -1,0 +1,19 @@
+name: Bug report
+description: Something in textkit does not work as expected
+title: "bug: "
+labels: ["bug", "triage"]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: The command you ran and the output you got.
+      placeholder: node src/cli.ts slug "..."  ->  ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
